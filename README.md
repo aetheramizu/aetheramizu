@@ -2,7 +2,7 @@
 
 Informatics Engineering student at Universitas Hasanuddin building full-stack web and mobile applications. I enjoy turning ideas into reliable, well-structured software across the web and mobile stack.
 
-[Website](https://aliefmohi.web.id) · [LinkedIn](https://www.linkedin.com/in/mohamad-alief-nauval-mohi/) · [Instagram](https://www.instagram.com/aliefmohi)
+[LinkedIn](https://www.linkedin.com/in/mohamad-alief-nauval-mohi/) · [Instagram](https://www.instagram.com/aliefmohi)
 
 ---
 
